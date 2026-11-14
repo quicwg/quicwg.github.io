@@ -22,6 +22,7 @@ formally standardized as RFCs:
 * [RFC 9287](https://www.rfc-editor.org/rfc/rfc9287.html) - Greasing the QUIC Bit
 * [RFC 9368](https://www.rfc-editor.org/rfc/rfc9368.html) - Compatible Version Negotiation for QUIC
 * [RFC 9369](https://www.rfc-editor.org/rfc/rfc9369.html) - QUIC Version 2
+* [RFC 10069](https://www.rfc-editor.org/rfc/rfc10069.html) - Managing Multiple Paths for a QUIC Connection
 
 ### Applicability, Manageability, and Operations
 
@@ -44,9 +45,6 @@ transferred back to the [HTTP WG](https://httpwg.org).
 In-progress documents for continued maintenance and evolution of QUIC, as described
 further in [our charter](https://datatracker.ietf.org/wg/quic/about/).
 
-* [Multipath](https://quicwg.org/multipath/draft-ietf-quic-multipath.html) -
-  [Datatracker](https://datatracker.ietf.org/doc/html/draft-ietf-quic-multipath) <img src="asset/ietf-logo-white.svg" width=20> /
-  [GitHub Repo](https://github.com/quicwg/multipath) <img src="asset/github-mark.svg" width=20>
 * [Acknowledgement Frequency](https://quicwg.org/ack-frequency/draft-ietf-quic-ack-frequency.html) -
   [Datatracker](https://datatracker.ietf.org/doc/html/draft-ietf-quic-ack-frequency) <img src="asset/ietf-logo-white.svg" width=20> /
   [GitHub Repo](https://github.com/quicwg/ack-frequency) <img src="asset/github-mark.svg" width=20>
@@ -96,7 +94,7 @@ join this effort by making [compatible Docker images](https://github.com/marten-
 
 ## Upcoming Meetings
 
-* IETF 125 Shenzen (Thursday 2026-03-19 11:30-12:30 Local)
+* IETF 127 San Francisco (Wednesday 2026-11-18 09:00-11:00 Local)
 
 ## Reporting Vulnerabilities
 

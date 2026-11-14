@@ -8,6 +8,8 @@ libraries) and QUIC-related tooling. Many of these are open source projects that
 welcome contributions. Several project include a "Vulnerability Reporting" field
 containing details for reporting vulnerability-related matters.
 
+Requests for new listings are not being considered at this time.
+
 Implementations
 : [aioquic](#aioquic)
 : [AppleQuic](#applequic)
